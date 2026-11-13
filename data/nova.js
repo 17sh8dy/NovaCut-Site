@@ -37,6 +37,14 @@ export const novaProducts = [
     icon: 'sparkle',
     url: 'https://atlas-website.shadylabs.workers.dev/',
   },
+  {
+    id: 'vexa',
+    group: 'Apps',
+    label: 'Vexa',
+    tagline: 'Browse the web',
+    icon: 'globe',
+    url: 'https://vexa.shadylabs.workers.dev/',
+  },
   /** No games are published yet, so this renders disabled instead of guessing a destination. */
   { id: 'nova-games', group: 'Apps', label: 'Nova Games', tagline: 'Coming soon', icon: 'gamepad', url: null },
 
@@ -56,6 +64,14 @@ export const novaProducts = [
     tagline: 'Download and learn about Atlas',
     icon: 'sparkle',
     url: 'https://atlas-website.shadylabs.workers.dev/',
+  },
+  {
+    id: 'vexa-site',
+    group: 'Websites',
+    label: 'Vexa Website',
+    tagline: 'Download and learn about Vexa',
+    icon: 'globe',
+    url: 'https://vexa.shadylabs.workers.dev/',
   },
   { id: 'nova', group: 'Websites', label: 'Nova', tagline: 'The Nova home page', icon: 'earth', url: 'https://nova-780.pages.dev/' },
   {
