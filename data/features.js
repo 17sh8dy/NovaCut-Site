@@ -70,6 +70,11 @@ export const featureGroups = [
         status: 'stable',
         body: 'Positions are stored as integer ticks rather than floating-point seconds, so thousands of edits never accumulate drift and cuts stay on exact frame boundaries.',
       },
+      {
+        title: 'Captions from SRT and VTT',
+        status: 'stable',
+        body: 'Import a subtitle file and every cue becomes a caption on the timeline, in a Clean, Boxed or Bold style. Edit any caption in place, and export the result back to SRT.',
+      },
     ],
   },
   {
@@ -196,6 +201,48 @@ export const featureGroups = [
     ],
   },
   {
+    id: 'paint',
+    title: 'Paint Studio',
+    lede: 'A painting workspace for art made from a blank canvas — illustration, game textures, decals and 2D animation.',
+    features: [
+      {
+        title: 'Natural brushes',
+        status: 'stable',
+        body: 'About 34 brushes: pencils, ink and calligraphy, oils, watercolour, airbrush, charcoal, graffiti with drips, scatter textures and smudge. Pressure, smoothing, symmetry and scatter are adjustable, and any image can become a custom brush tip.',
+      },
+      {
+        title: 'Layer studio',
+        status: 'stable',
+        body: 'Raster and vector layers with masks, blend modes, clipping groups, alpha lock, opacity and merge down.',
+      },
+      {
+        title: 'Vector tools and type',
+        status: 'stable',
+        body: 'Rectangles, ellipses, stars, pen paths and text that stay editable and scale without losing quality, with SVG export.',
+      },
+      {
+        title: 'Seamless textures',
+        status: 'stable',
+        body: 'Tile mode paints across the edges and shows the neighbouring tiles. 14 generators (terrain, bricks, wood and more) start a texture, and Make Seamless fixes an existing image.',
+      },
+      {
+        title: 'PBR texture maps',
+        status: 'stable',
+        body: 'Export albedo, normal, height, roughness, ambient occlusion and metallic maps together, at the resolution you choose.',
+      },
+      {
+        title: 'Frame-by-frame animation',
+        status: 'stable',
+        body: 'Add, duplicate and reorder frames with onion skin and playback, then export a GIF, WebM, sprite sheet or PNG sequence.',
+      },
+      {
+        title: 'Layered projects and high resolution',
+        status: 'stable',
+        body: 'Save layered .novapaint projects or OpenRaster (.ora) files, and export transparent PNGs at up to 8192 pixels on a side.',
+      },
+    ],
+  },
+  {
     id: 'export',
     title: 'Export',
     lede: 'A real encoder pipeline: frames stream from the GPU compositor straight into FFmpeg.',
@@ -296,10 +343,6 @@ export const featureGroups = [
  * list carries a date, because no date has been decided.
  */
 export const planned = [
-  {
-    title: 'Captions',
-    body: 'The captions panel exists in the interface but is a placeholder — automatic generation and SRT import are not built yet.',
-  },
   {
     title: 'Audio library',
     body: 'A browser for background music and sound effects is stubbed out in the interface and has no content behind it yet.',

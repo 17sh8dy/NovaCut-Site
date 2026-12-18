@@ -24,12 +24,12 @@ export const site = {
   name: 'Nova Cut',
   tagline: 'Powerful editing. Made open.',
   description:
-    'Nova Cut is a powerful desktop video and photo editor built for creators. Every core editing feature will always be free.',
+    'Nova Cut is a powerful desktop video, photo and paint editor built for creators. Every core editing feature will always be free.',
   /**
    * Used to build absolute URLs for Open Graph and canonical tags. Set this to the real domain
    * before deploying — relative OG images are ignored by most crawlers.
    */
-  origin: 'https://novacut.app',
+  origin: 'https://nova-cut-site.shadylabs.workers.dev',
   /** Set at build time so the footer year can never go stale. */
   year: new Date().getFullYear(),
   license: 'MIT',
@@ -65,16 +65,16 @@ export const site = {
  */
 export const releaseStatus = 'released';
 
-export const version = '1.0.1';
+export const version = '1.1.0';
 
 /** ISO date, or null while unreleased. Never guess this. */
-export const releaseDate = '2026-10-26';
+export const releaseDate = '2026-12-18';
 
 /**
  * The date the current Windows artifacts were produced locally. This is a BUILD date, not a
  * release date, and every surface that shows it labels it as such.
  */
-export const buildDate = '2026-10-26';
+export const buildDate = '2026-12-18';
 
 export const platforms = {
   windows: {
@@ -88,11 +88,11 @@ export const platforms = {
         id: 'win-installer',
         label: 'Installer',
         format: 'NSIS installer (.exe)',
-        filename: 'Nova Cut-1.0.1-x64.exe',
+        filename: 'Nova Cut-1.1.0-x64.exe',
         /** Exact byte size of the produced artifact. */
-        sizeBytes: 156724688,
+        sizeBytes: 156878536,
         /** null while unreleased — the button renders disabled rather than 404ing. */
-        url: 'https://github.com/17sh8dy/NovaCut/releases/download/v1.0.1/Nova-Cut-1.0.1-x64.exe',
+        url: 'https://github.com/17sh8dy/NovaCut/releases/download/v1.1.0/Nova-Cut-1.1.0-x64.exe',
         recommended: true,
         note: 'Lets you choose the install location, adds Start menu and desktop shortcuts, and associates .novacut project files.',
       },
@@ -100,9 +100,9 @@ export const platforms = {
         id: 'win-portable',
         label: 'Portable',
         format: 'Portable executable (.exe)',
-        filename: 'Nova Cut-1.0.1-portable.exe',
-        sizeBytes: 156434132,
-        url: 'https://github.com/17sh8dy/NovaCut/releases/download/v1.0.1/Nova-Cut-1.0.1-portable.exe',
+        filename: 'Nova Cut-1.1.0-portable.exe',
+        sizeBytes: 156587879,
+        url: 'https://github.com/17sh8dy/NovaCut/releases/download/v1.1.0/Nova-Cut-1.1.0-portable.exe',
         recommended: false,
         note: 'Runs without installing. Useful on machines where you cannot install software.',
       },

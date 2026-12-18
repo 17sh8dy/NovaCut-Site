@@ -19,6 +19,31 @@
 
 export const releases = [
   {
+    version: '1.1.0',
+    name: 'Paint Studio and captions',
+    status: 'released',
+    date: '2026-12-18',
+    summary:
+      'Adds Paint Studio, a third workspace for painting, illustration, seamless game textures and frame-by-frame ' +
+      'animation, and brings SRT and VTT caption import to the video editor.',
+    sections: {
+      new: [
+        'Paint Studio: start from a blank canvas, a texture size or an animation preset, up to 8192 pixels on a side.',
+        'About 34 brushes across sketch, ink, oil, watercolour, airbrush, graffiti (with drips), scatter textures, smudge and eraser, with pressure, smoothing, symmetry and custom brushes made from any image.',
+        'Layers with masks, blend modes, clipping, alpha lock and merge, plus vector shapes, pen paths and text that stay sharp at any size.',
+        'Tile mode paints across the edges so a texture repeats seamlessly; 14 seamless texture generators and Make Seamless for existing images.',
+        'PBR export: albedo, normal, height, roughness, ambient occlusion and metallic maps in one zip, at the resolution you choose.',
+        'Frame-by-frame animation with onion skin and playback, exported as GIF, WebM, a sprite sheet or a PNG sequence.',
+        'Layered .novapaint projects, plus PNG (with transparency), JPEG, WebP, SVG and OpenRaster (.ora) export.',
+        'Captions in the video editor: import SRT or VTT by browsing or dropping the file, choose Clean, Boxed or Bold, edit any caption inline, and export back to SRT. Overlapping captions go on separate tracks so they all show.',
+      ],
+      improved: [
+        'The product switcher links to the Nova Cut and Replay.GG websites.',
+        'The home screen shows all three workspaces side by side.',
+      ],
+    },
+  },
+  {
     version: '1.0.1',
     name: 'Exports with sound, and vertical video',
     status: 'released',

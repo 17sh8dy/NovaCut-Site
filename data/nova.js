@@ -90,6 +90,14 @@ export const novaProducts = [
     icon: 'star',
     url: 'https://nova-review.shadylabs.workers.dev/',
   },
+  {
+    id: 'replay-gg-site',
+    group: 'Websites',
+    label: 'Replay.GG Website',
+    tagline: 'Download and learn about Replay.GG',
+    icon: 'gamepad',
+    url: 'https://replay-gg-site.shadylabs.workers.dev/',
+  },
   /** This site. It is the current page, so it renders as "You're here". */
   {
     id: 'nova-cut-site',
@@ -97,6 +105,6 @@ export const novaProducts = [
     label: 'Nova Cut Website',
     tagline: 'Nova Cut download site',
     icon: 'scissors',
-    url: 'https://novacut.app',
+    url: 'https://nova-cut-site.shadylabs.workers.dev/',
   },
 ];
