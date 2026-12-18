@@ -235,7 +235,7 @@ export function downloadPage() {
 
   return page({
     title: 'Download — Nova Cut',
-    description: `Download Nova Cut ${version} for Windows. Free desktop video and photo editing, with no account, no watermark and no subscription.`,
+    description: `Download Nova Cut ${version} for Windows. Free desktop video, photo and paint editing, with no account, no watermark and no subscription.`,
     path: '/download/',
     current: '/download/',
     body,

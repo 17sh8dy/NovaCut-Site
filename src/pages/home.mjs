@@ -18,6 +18,7 @@ import { button, icons, shot, esc, reveal } from '../components.mjs';
 const FREE = [
   'Video editing',
   'Photo editing',
+  'Painting',
   'Timeline tools',
   'Audio tools',
   'Transitions',
@@ -26,8 +27,8 @@ const FREE = [
   'Future editing improvements',
 ];
 
-/** Three groups lifted from the catalog for the home summary; Features has all six. */
-const HIGHLIGHT_IDS = ['video', 'effects', 'photo'];
+/** One group per editor, lifted from the catalog for the home summary; Features has them all. */
+const HIGHLIGHT_IDS = ['video', 'photo', 'paint'];
 
 function highlights() {
   return featureGroups
@@ -58,7 +59,7 @@ export function homePage() {
         <div class="hero__inner">
           <p class="eyebrow">Nova Cut</p>
           <h1>Powerful editing.<br>Made open.</h1>
-          <p class="lede">Nova Cut is a powerful desktop video and photo editor built for creators who want
+          <p class="lede">Nova Cut is a powerful desktop video, photo and paint editor built for creators who want
             professional tools without putting essential editing features behind a subscription.</p>
           <div class="btn-row">
             ${button({ href: '/download/', label: 'Download Nova Cut', icon: icons.download, large: true })}
@@ -122,9 +123,9 @@ export function homePage() {
       <div class="wrap">
         <div class="section-head">
           <p class="eyebrow">What’s inside</p>
-          <h2>Two editors. One application.</h2>
-          <p class="lede">Cut the video and design its thumbnail without leaving the app — or paying for two
-            of them.</p>
+          <h2>Three editors. One application.</h2>
+          <p class="lede">Cut the video, design its thumbnail and paint the artwork without leaving the
+            app — or paying for three of them.</p>
         </div>
         ${reveal(`<div class="grid grid--3">${highlights()}</div>`, { stagger: true })}
         <div class="btn-row" style="margin-top:var(--s7)">
@@ -197,7 +198,7 @@ export function homePage() {
   return page({
     title: 'Nova Cut — Powerful Editing. Made Open.',
     description:
-      'Nova Cut is a powerful desktop video and photo editor built for creators. Every core editing feature will always be free.',
+      'Nova Cut is a powerful desktop video, photo and paint editor built for creators. Every core editing feature will always be free.',
     path: '/',
     current: '/',
     body,

@@ -20,7 +20,7 @@ export const faqGroups = [
       {
         q: 'What is Nova Cut?',
         body: [
-          'Nova Cut is a desktop video and photo editor. It combines a multi-track, non-linear video timeline and a layer-based image editor in one application, built for creators who need to cut a video and design its thumbnail without paying for two subscriptions.',
+          'Nova Cut is a desktop video, photo and paint editor. It combines a multi-track, non-linear video timeline, a layer-based image editor and a painting studio in one application, built for creators who need to cut a video, design its thumbnail and paint its artwork without paying for three subscriptions.',
           'It is a native desktop application rather than a website — your media stays on your own machine, and editing does not require an internet connection.',
         ],
       },

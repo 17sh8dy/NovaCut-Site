@@ -99,7 +99,7 @@ function footer() {
       <div class="footer__top">
         <div class="footer__brand">
           <a class="logo" href="/">${symbol(2)}<span>Nova Cut</span></a>
-          <p>${esc(site.tagline)} A desktop video and photo editor whose core editing features will always be free.</p>
+          <p>${esc(site.tagline)} A desktop video, photo and paint editor whose core editing features will always be free.</p>
         </div>
         ${footerLinks.map(column).join('')}
       </div>
@@ -124,7 +124,7 @@ function structuredData(extra) {
     '@type': 'SoftwareApplication',
     name: site.name,
     applicationCategory: 'MultimediaApplication',
-    applicationSubCategory: 'Video and photo editor',
+    applicationSubCategory: 'Video, photo and paint editor',
     operatingSystem: 'Windows 10 (64-bit) or later',
     softwareVersion: version,
     description: site.description,

@@ -30,12 +30,12 @@ export function aboutPage() {
             the ability to cut a clip, add a title and export a file — and losing that ability the month you
             stop.</p>
 
-          <p>Nova Cut is a desktop video and photo editor built the other way round. You download it, it
+          <p>Nova Cut is a desktop video, photo and paint editor built the other way round. You download it, it
             runs on your machine, it opens your files, and it keeps working. There is no account, no trial
             period, no watermark, and no feature in the editor that stops working when you stop paying.</p>
 
           <h2>What “always free” actually covers</h2>
-          <p>Video editing. Photo editing. The timeline tools. Audio tools. Transitions. Effects. Export.
+          <p>Video editing. Photo editing. Painting. The timeline tools. Audio tools. Transitions. Effects. Export.
             And the improvements made to all of them from here on. These are what an editor <em>is</em>, and
             they stay part of the free Nova Cut experience.</p>
           <p>The one honest asterisk is AI. Nova Cut has no AI features today. If it gains them, they may be

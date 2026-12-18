@@ -60,7 +60,7 @@ export function featuresPage() {
         <p class="eyebrow">Features</p>
         <h1 style="font-size:var(--t-h1);max-width:18ch">Everything in the box.</h1>
         <p class="lede" style="margin-top:var(--s5);max-width:64ch">${total} capabilities across the video
-          editor, the photo editor and the export pipeline — each one confirmed in the running application
+          editor, the photo editor, Paint Studio and the export pipeline — each one confirmed in the running application
           before it was written down here. What isn’t built yet is listed at the bottom, separately.</p>
         <nav class="btn-row" style="margin-top:var(--s6)" aria-label="Jump to a section">
           ${featureGroups
@@ -127,7 +127,7 @@ export function featuresPage() {
   return page({
     title: 'Features — Nova Cut',
     description:
-      'Multi-track video editing, 53 GPU effects, 18 transitions, a layer-based photo editor and export to 8K. Every feature listed is confirmed in the running application.',
+      'Multi-track video editing, 53 GPU effects, 18 transitions, a layer-based photo editor, a painting studio and export to 8K. Every feature listed is confirmed in the running application.',
     path: '/features/',
     current: '/features/',
     body,

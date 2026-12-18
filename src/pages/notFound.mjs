@@ -10,7 +10,7 @@ export function page() {
   return shell({
     title: 'Page not found — Nova Cut',
     description:
-      'That page does not exist. Nova Cut is a desktop video and photo editor whose core editing features will always be free.',
+      'That page does not exist. Nova Cut is a desktop video, photo and paint editor whose core editing features will always be free.',
     path: '/404.html',
     body: `
     <section class="section" style="min-height:52vh;display:grid;align-content:center">
