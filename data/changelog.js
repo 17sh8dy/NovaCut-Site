@@ -19,6 +19,30 @@
 
 export const releases = [
   {
+    version: '1.1.1',
+    name: 'Updates that work',
+    status: 'released',
+    date: '2026-12-19',
+    summary:
+      'Fixes automatic updates, which never ran in earlier versions, and adds a button to check for updates yourself. ' +
+      'If you have 1.0.0, 1.0.1 or 1.1.0, download and install this version once by hand: those versions cannot find ' +
+      'updates on their own.',
+    sections: {
+      new: [
+        'Check now, in Settings → General → Updates, and Check for Updates in the Help menu. It tells you if you are up to date, if there is a new version, or if the check failed.',
+      ],
+      improved: [
+        'Restart and update installs over your existing copy and reopens Nova Cut, without going through the setup wizard again.',
+        'An update download shows its progress on the taskbar.',
+      ],
+      fixed: [
+        'Automatic update checks never started, so no one was offered 1.0.1 or 1.1.0.',
+        'Restart and update now asks about unsaved changes before closing.',
+        'A failed update download is reported, with a link to the download page, instead of stopping silently.',
+      ],
+    },
+  },
+  {
     version: '1.1.0',
     name: 'Paint Studio and captions',
     status: 'released',

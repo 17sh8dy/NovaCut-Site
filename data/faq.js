@@ -80,6 +80,14 @@ export const faqGroups = [
         ],
       },
       {
+        q: 'How do I update Nova Cut?',
+        body: [
+          'The installed version checks for updates while it is open and asks before it downloads or installs anything. To check yourself, use **Check now** in Settings → General, or **Check for Updates** in the Help menu.',
+          'Versions **1.0.0, 1.0.1 and 1.1.0** cannot find updates. If you have one of those, download the latest installer once and run it; your projects and preferences are kept.',
+          'The portable version does not update itself. Download the new one when you want it.',
+        ],
+      },
+      {
         q: 'Does uninstalling delete my projects?',
         body: [
           'No. Uninstalling removes the application and leaves your projects, preferences and exports where they are. Your own files are never removed by the uninstaller.',
