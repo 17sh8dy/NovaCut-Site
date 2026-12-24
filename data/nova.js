@@ -45,6 +45,15 @@ export const novaProducts = [
     icon: 'globe',
     url: 'https://vexa.shadylabs.workers.dev/',
   },
+  /** No website of its own yet, so this goes to the public releases page. */
+  {
+    id: 'nova-desktop',
+    group: 'Apps',
+    label: 'Nova Desktop',
+    tagline: 'Every Nova product in one place',
+    icon: 'monitor',
+    url: 'https://github.com/17sh8dy/Nova-Desktop/releases/latest',
+  },
   /** No games are published yet, so this renders disabled instead of guessing a destination. */
   { id: 'nova-games', group: 'Apps', label: 'Nova Games', tagline: 'Coming soon', icon: 'gamepad', url: null },
 
