@@ -19,6 +19,22 @@
 
 export const releases = [
   {
+    version: '1.1.2',
+    name: 'Paint in the View menu',
+    status: 'released',
+    date: '2026-12-24',
+    summary:
+      'A small release: the View menu and the product switcher are complete, and popups carry the right name. ' +
+      'Nova Cut 1.1.1 offers this update itself. If you have 1.1.0 or older, download and install it once by hand.',
+    sections: {
+      new: ['Nova Desktop is in the product switcher.'],
+      fixed: [
+        'The View menu now lists the Paint Editor alongside the Video and Photo editors.',
+        'Popups such as “Discard unsaved changes” were titled @opencut/desktop. They now read @NovaCut/desktop.',
+      ],
+    },
+  },
+  {
     version: '1.1.1',
     name: 'Updates that work',
     status: 'released',
